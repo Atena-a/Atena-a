@@ -1,11 +1,20 @@
-# 💫 About Me:
- Hi, I'm **Atena Androodi** 👋<br><br>Computer Science student and aspiring Software Developer.<br><br>I build modern websites and experiment with AI-powered applications, occasionally embracing a bit of vibe coding along the way.<br><br>Currently learning Python and Artificial Intelligence while sharpening my web development skills.<br><br>📫 Open to collaborate: **atenaandrody@gmail.com**
+<h1 align="center">Hey there! I'm Atena.👋</h1>
+I'm **Atena Androodi** from Iran. <br><br>💻 Computer Science student and aspiring Software Developer.<br><br>🚀 Building Modern Websites and turning ideas into reality<br><br>🤖 Learning Python & AI  while sharpening my web development skills.<br><br>📫 Open to collaborate: **atenaandrody@gmail.com**
+ 
+**Connect with me**:
+<p align="left">
+<a href="https://linkedin.com/in/atena-androudi">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
+<a href="https://instagram.com/a.atena._.a">
+<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
+</a>
+<a href="mailto:atenaandrody@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+</p>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a.atena._.a) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/atena-androudi‏) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:atenaandrody@gmail.com) 
-
-## 💻 Tech Stack:
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat-square&logo=WordPress&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
-
+**Languages & Tools**:
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,py,wordpress,figma,git)](https://skillicons.dev)
+<br>
 ![](https://streak-stats.demolab.com/?user=Atena-a&theme=transparent&hide_border=true)<br/>
